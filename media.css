@@ -1,0 +1,394 @@
+
+@media screen and (max-width:301px) {
+     .button-search {
+        padding-top: 35% !important;
+        display: block !important;
+    }
+    .weather-details {
+        position: relative;
+        left: 9%;
+        width: 90%;
+    }
+    .weather-desc{
+        margin: 0 !important;
+        position: relative;
+        right: 16%;
+    }
+    .button-search button{
+        width: 100%;
+    }
+    .Weather-Degree {
+        font-size: 42px;
+    }
+}
+@media screen and (max-width:336px) {
+.Weather-Degree {
+    font-size: 42px;
+}
+}
+@media screen and (max-width:258px) {
+    .Weather-Degree {
+        font-size: 38px;
+    }
+    }
+    @media screen and (max-width:239px) {
+        .Weather-Degree {
+            font-size: 34px;
+        }
+        .CurrentCityName .day-date{
+            display: flex !important;
+            flex-direction: column !important;
+        }
+        }
+        @media screen and (max-width:211px) {
+            .Weather-Degree {
+                font-size: 30px;
+            }
+            }
+ @media screen and (max-width:189px) {
+  .Weather-Degree {
+      font-size: 25px;
+        }
+   }
+@media screen and (max-width:1400px) {
+    #ImgBox{
+        width: 68%;
+        height: 77vh;
+    }
+}
+@media screen and (max-width:1350px) {
+    #ImgBox{
+        width: 66%;
+        height: 68vh;
+    }
+}
+@media screen and (max-width:1310px) {
+    #ImgBox{
+        width: 66%;
+        height: 67vh;
+    }
+}
+@media screen and (max-width:1250px) {
+    #ImgBox{
+        width: 66%;
+        height: 66vh;
+    }
+}
+@media screen and (max-width:1217px) {
+    #ImgBox{
+        width: 66%;
+        height: 65vh;
+    }
+}
+@media screen and (max-width:1175px) {
+    #ImgBox{
+        width: 68%;
+        height: 34vh;
+    }
+}
+@media screen and (max-width:1100px) {
+    #ImgBox{
+        width: 66%;
+        height: 55vh;
+    }
+}
+@media screen and (max-width:1060px) {
+    #ImgBox{
+        width: 50%;
+        height: 58vh;
+    }
+}
+@media screen and (max-width:1000px) {
+    #ImgBox{
+        width: 66%;
+        height: 49vh;
+    }
+}
+@media screen and (max-width:950px) {
+    #ImgBox{
+        width: 75%;
+        height: 35vh;
+    }
+}
+@media screen and (max-width:911px) {
+    #ImgBox{
+        width: 66%;
+        height: 45vh;
+    }
+}
+@media screen and (max-width:869px) {
+    #ImgBox{
+        width: 66%;
+        height: 43vh;
+    }
+}
+@media screen and (max-width:830px) {
+    #ImgBox{
+        width: 66%;
+        height: 41vh;
+    }
+}
+@media screen and (max-width:790px) {
+    #ImgBox{
+        width: 79%;
+        height: 37vh;
+    }
+}
+@media screen and (max-width:754px) {
+    #ImgBox{
+        width: 66%;
+        height: 36vh;
+    }
+}
+@media screen and (max-width:700px) {
+    #ImgBox{
+        width: 74%;
+        height: 40vh;
+    }
+}
+@media screen and (max-width:640px) {
+    #ImgBox{
+        width: 66%;
+        height: 30vh;
+    }
+}
+@media screen and (max-width:580px) {
+    #ImgBox{
+        width: 66%;
+        height: 28vh;
+    }
+}
+@media screen and (max-width: 545px) {
+    #ImgBox {
+        width: 68%;
+        height: 34vh;
+    }
+}
+@media screen and (max-width:500px) {
+    #ImgBox{
+        width: 64%;
+        height: 24vh;
+    }
+}
+@media screen and (max-width:479px) {
+    #ImgBox{
+        width: 64%;
+        height: 22vh;
+    }
+}
+@media screen and (max-width:440px) {
+    #ImgBox{
+        width: 91%;
+        height: 26vh;
+    }
+}
+@media screen and (max-width:400px) {
+    #ImgBox{
+        width: 72%;
+        height: 21vh;
+    }
+}
+@media screen and (max-width:384px) {
+    #ImgBox{
+        width: 85%;
+        height: 32vh;
+    }
+}
+@media screen and (max-width:350px) {
+    #ImgBox{
+        width: 92%;
+        height: 24vh;
+    }
+}
+@media screen and (max-width:327px) {
+    #ImgBox{
+        width: 70%;
+        height: 17vh;
+    }
+}
+@media screen and (max-width:1400px) {
+    #galleryBoxLight{
+        width: 66%;
+        height: 70vh;
+    }
+}
+@media screen and (max-width:189px) {
+    .Weather-Degree {
+        font-size: 25px;
+          }
+     }
+     @media screen and (max-width:1400px) {
+        #galleryBoxLight{
+            width: 68%;
+            height: 77vh;
+        }
+    }
+    @media screen and (max-width:1350px) {
+        #galleryBoxLight{
+            width: 66%;
+            height: 68vh;
+        }
+    }
+    @media screen and (max-width:1310px) {
+        #galleryBoxLight{
+            width: 66%;
+            height: 69vh;
+        }
+    }
+    @media screen and (max-width:1250px) {
+        #galleryBoxLight{
+            width: 66%;
+            height: 63vh;
+        }
+    }
+    @media screen and (max-width:1217px) {
+        #galleryBoxLight{
+            width: 66%;
+            height: 61vh;
+        }
+    }
+    @media screen and (max-width:1175px) {
+        #galleryBoxLight{
+            width: 68%;
+            height: 34vh;
+        }
+    }
+    @media screen and (max-width:1100px) {
+        #galleryBoxLight{
+            width: 66%;
+            height: 55vh;
+        }
+    }
+    @media screen and (max-width:1060px) {
+        #galleryBoxLight{
+            width: 50%;
+            height: 58vh;
+        }
+    }
+    @media screen and (max-width:1000px) {
+        #galleryBoxLight{
+            width: 66%;
+            height: 49vh;
+        }
+    }
+    @media screen and (max-width:950px) {
+        #galleryBoxLight{
+            width: 75%;
+            height: 35vh;
+        }
+    }
+    @media screen and (max-width:911px) {
+        #galleryBoxLight{
+            width: 66%;
+            height: 45vh;
+        }
+    }
+    @media screen and (max-width:869px) {
+        #galleryBoxLight{
+            width: 66%;
+            height: 43vh;
+        }
+    }
+    @media screen and (max-width:830px) {
+        #galleryBoxLight{
+            width: 66%;
+            height: 41vh;
+        }
+    }
+    @media screen and (max-width:790px) {
+        #galleryBoxLight{
+            width: 79%;
+            height: 37vh;
+        }
+    }
+    @media screen and (max-width:754px) {
+        #galleryBoxLight{
+            width: 66%;
+            height: 36vh;
+        }
+    }
+    @media screen and (max-width:700px) {
+        #galleryBoxLight{
+            width: 74%;
+            height: 40vh;
+        }
+    }
+    @media screen and (max-width:640px) {
+        #galleryBoxLight{
+            width: 66%;
+            height: 30vh;
+        }
+    }
+    @media screen and (max-width:580px) {
+        #galleryBoxLight{
+            width: 66%;
+            height: 28vh;
+        }
+    }
+    @media screen and (max-width: 545px) {
+        #galleryBoxLight {
+            width: 68%;
+            height: 34vh;
+        }
+    }
+    @media screen and (max-width:500px) {
+        #galleryBoxLight{
+            width: 64%;
+            height: 24vh;
+        }
+    }
+    @media screen and (max-width:479px) {
+        #galleryBoxLight{
+            width: 64%;
+            height: 22vh;
+        }
+    }
+    @media screen and (max-width:440px) {
+        #galleryBoxLight{
+            width: 91%;
+            height: 26vh;
+        }
+    }
+    @media screen and (max-width:400px) {
+        #galleryBoxLight{
+            width: 72%;
+            height: 21vh;
+        }
+    }
+    @media screen and (max-width:384px) {
+        #galleryBoxLight{
+            width: 85%;
+            height: 32vh;
+        }
+    }
+    @media screen and (max-width:350px) {
+        #galleryBoxLight{
+            width: 92%;
+            height: 24vh;
+        }
+    }
+    @media screen and (max-width:327px) {
+        #galleryBoxLight{
+            width: 70%;
+            height: 17vh;
+        }
+    }
+  @media screen and (max-width:327px) {
+      #galleryBoxLight{
+          width: 70%;
+          height: 17vh;
+      }
+  }
+
+@media screen and (max-width:566px) {
+    .button-subscribe{
+       display: flex !important;
+       flex-direction: column !important;
+    }
+    .button-subscribe input{
+        width: 60% !important;
+    }
+    .button-subscribe button{
+        width: 60% !important;
+    }
+}

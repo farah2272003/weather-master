@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Services</title>
+    <link rel="shortcut icon" href="./wb_sunny_71dp_5F6368_FILL0_wght400_GRAD0_opsz48.png" type="img/png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="./bootstrap.min.css">
+    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="./media.css">
+</head>
+<body >
+    <nav class="navbar navbar-expand-lg pt-4 pb-4 bg-transparent position-fixed end-0 start-0 z-3">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center gap-2" href="#">
+                <img src="logo.png" alt="Logo" width="30" height="24" class="d-inline-block align-text-top ">
+                <span class="fw-bold text-white" id="Sweather">Weather</span> <span class="text-primary fw-bold">Services</span>
+              </a>
+          <button class="navbar-toggler" id="navbartoggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav ms-auto mb-2 mb-lg-0 d-flex gap-2 p-2" id="navbarNav">
+              <li class="nav-item">
+                <a class="nav-link fw-semibold active" aria-current="page" href="#BackgroundMainImg" id="navScroll">Current weather</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link fw-semibold" id="navScroll1" href="#WeatherForecast">Weather Forecast</a>
+              </li>
+              <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle" id="navScroll2" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                    Weather 
+                </a>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" id="navScroll5" href="#WeatherMaps">Weather Maps</a></li>
+                  <li><a class="dropdown-item" id="navScroll6" href="#WeatherAlerts">Weather Alerts</a></li>
+                
+                </ul>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link fw-semibold" id="navScroll3" href="#Gallery">Gallery</a>
+              </li>
+              <li class="nav-item"></li>
+                <a class="nav-link fw-semibold" id="navScroll4" href="#Contact">Contacts</a>
+              </li>
+            </ul>
+
+          </div>
+        </div>
+      </nav>
+
+
+      <div data-bs-spy="scroll" data-bs-target="#navbar-example2"  data-bs-smooth-scroll="true" class="scrollspy-example bg-body-tertiary" tabindex="0">
+
+
+      <section id="BackgroundMainImg" class="BackgroundMainImg" style="background-image: url(weather-bg.jpg); height: 100vh;">
+        <div class="overlay position-absolute bg-dark w-100 h-100 bg-opacity-50 d-flex justify-content-between align-items-center ">
+            <div class="container">
+                <div class="row gy-5">
+                    <div class="col-md-6 d-flex justify-content-center align-items-center" >
+                        <div class="button-search d-flex justify-content-center w-100">
+                            <input type="search" class="form-control w-100 p-3 rounded-0" id="search"  placeholder="Search for weather">
+                            <button type="submit" class="btn btn-primary rounded-0" onclick="reset()" >Search</button>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div id="data"></div>
+                        <div id="Temp"></div>
+                    </div>                
+                  </div>
+                </div>
+        </div>
+      </section>
+      <section id="WeatherForecast" class="pt-5 pb-5">
+       <div class="container">
+        <div class="DailyForecast">
+            <h2 class="text-center">Weather Forecast</h2>
+        </div>
+        <div class="ButtonWeatherForecast text-center pt-2 mb-4">
+            <button class="buttonDay btn btn-light text-primary active" id="ClickOn3Days">1 Days</button>
+            <button class="buttonDay btn btn-light text-primary" id="ClickOn5Days">2 Days</button>
+            <button class="buttonDay btn btn-light text-primary" id="ClickOn7Days">3 Days</button>
+            
+        </div>
+            <div class="row d-flex justify-content-center align-items-center" id="Day3">
+                <div class="col-md-6 col-lg-4 col-xl-3 mb-4" >
+                    <div id="boxWeatherForecast"></div>
+                </div>
+               
+               
+               </div>
+       <div class="row d-flex justify-content-center align-items-center d-none" id="Day5">
+        <div class="col-md-6 col-lg-4 col-xl-3 mb-4" >
+            <div id="boxWeatherForecast21"></div>
+        </div>
+        <!-- <div class="col-md-6 col-lg-4 col-xl-3 mb-4">
+            <div id="boxWeatherForecast22"></div>
+        </div>
+        <div class="col-md-6 col-lg-4 col-xl-3 mb-4">
+            <div id="boxWeatherForecast23"></div>
+        </div>
+        <div class="col-md-6 col-lg-4 col-xl-3 mb-4">
+            <div id="boxWeatherForecast24"></div>
+        </div>
+        <div class="col-md-6 col-lg-4 col-xl-3 mb-4">
+            <div id="boxWeatherForecast25"></div>
+        </div> -->
+        <div class="col-md-6 col-lg-4 col-xl-3 mb-4">
+            <div id="boxWeatherForecast2"></div>
+        </div>
+       </div>
+       <div class="row d-flex justify-content-center align-items-center d-none" id="Day7">
+        <div class="col-md-6 col-lg-4 col-xl-3 mb-4" >
+           <div id="boxWeatherForecast31"></div>
+        </div>
+        <div class="col-md-6 col-lg-4 col-xl-3 mb-4">
+            <div id="boxWeatherForecast32"></div>
+        </div>
+        <div class="col-md-6 col-lg-4 col-xl-3 mb-4">
+            <div id="boxWeatherForecast3"></div>     
+        </div>
+       </div>
+       </div>
+      </section>
+
+
+
+
+      <section id="WeatherMaps" class=" pt-5 pb-5 ">
+        <div class="container">
+            <div class="DailyForecastMaps mb-5">
+                <h2 class="text-center">Weather Maps</h2>
+            </div>
+            <div class="row gy-3">
+                <div class="col-md-4">
+                   <div class="inner ">
+                    <div class="BoxDailyForecastMaps">
+                        <img src="temperature-map.jpg" class="w-100" alt="">
+                        <h5>Temperature Map</h5>
+                    </div>
+                    <div id="LightImgBox" class="z-3 d-none position-fixed d-flex bg-dark end-0 start-0 bottom-0 top-0 bg-opacity-50 d-flex justify-content-center align-items-center">
+                        <div id="ImgBox" class="ImgBox d-flex justify-content-between align-items-center position-fixed " >
+                            <i id="chevronleft" class="m-4 text-black fs-4 fa fa-chevron-left"></i>    
+                            <i id="ClostBTN" class="m-4 text-black fs-4 fa fa-xmark-circle position-absolute top-0 end-0"></i>
+                            <i id="chevronRight" class="m-4 text-black fs-4 fa fa-chevron-right"></i>
+                        </div>
+                    </div>
+                   </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="BoxDailyForecastMaps">
+                        <img src="precipitation-map.jpg" class="w-100" alt="">
+                        <h5>Precipitation Map</h5>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="BoxDailyForecastMaps">
+                        <img src="wind-map.png" class="w-100" alt="">
+                        <h5>Temperature Map</h5>
+                    </div>
+                </div>
+            </div>
+      </section>
+
+
+
+
+
+      <section id="WeatherAlerts" class="pt-5 pb-5">
+        <div class="container">
+            <div class="DailyForecastMaps mb-5">
+                <h2 class="text-center">Weather Alerts</h2>
+            </div>
+            <div class="row gy-3">
+                <div class="col-md-4">
+                    <div class="alert-card">
+                        <i class="fa fa-exclamation-triangle fs-1 text-danger pt-4"></i>
+                        <h5>Thunderstorm Warning</h5>
+                        <p>Severe thunderstorms expected in the area. Take necessary precautions.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="alert-card">
+                        <i class="fa-solid fa-cloud-showers-heavy fs-1 text-danger pt-4"></i>
+                        <h5>Flood Alert</h5>
+                        <p>Heavy rainfall expected. Possible flooding in low-lying areas.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="alert-card">
+                        <i class="fa fa-exclamation-triangle fs-1 text-danger  pt-4"></i>
+                        <h5>Snowstorm Warning</h5>
+                        <p>Heavy snowfall expected. Travel disruptions are likely.</p>
+                    </div>
+                </div>
+            </div>
+      </section>
+
+
+
+
+
+
+
+      <section id="Gallery" class="mb-5">
+        <div class="container">
+            <div class="DailyForecastMaps mb-5">
+                <h2 class="text-center pt-5">Gallery</h2>
+            </div>
+            <div class="row gy-3">
+                <div class="col-lg-4 col-md-6 col-sm-12">
+                    <div class="gallery-card">
+                     <div class="gallery-card-photo overflow-hidden">
+                        <img src="1.jpg" class="w-100" alt="">
+                     </div>
+                     <div id="galleryBox" class="z-3 d-none galleryBox position-fixed bg-dark w-100 h-100 end-0 start-0 top-0 bg-opacity-50 d-flex justify-content-center align-items-center">
+                        <div id="galleryBoxLight" class="galleryBoxLight d-flex justify-content-between align-items-center position-relative ">
+                            <i id="ArrowRight" class="m-3 fs-4 text-white fa fa-chevron-circle-left"></i>
+                            <i id="ArrowClose" class="m-3 fs-4 text-white fa fa-xmark-circle position-absolute top-0 end-0"></i>
+                            <i id="Arrowleft" class="m-3 fs-4 text-white fa fa-chevron-circle-right"></i>
+                        </div>
+                     </div>
+                        <div class="gallery-info">
+                            <p class="fs-4 fw-semibold">Sent by: John Doe</p>
+                        <p class="fs-5">Location: New York, USA</p>
+                        <p class="fs-5">Rating: <i class="text-warning fa fa-star"></i> 
+                            <i class="text-warning fa fa-star"></i> 
+                            <i class="text-warning fa fa-star"></i> 
+                            <i class="text-warning fa fa-star"></i> 
+                            <i class="text-warning fa fa-star-half"></i> </p>
+                        </div>   
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 col-sm-12">
+                    <div class="gallery-card">
+                        <div class="gallery-card-photo overflow-hidden">
+                        <img src="thumb-2.jpg" class="w-100" alt="">
+                        </div>
+                        <div class="gallery-info">
+                            <p class = "fs-4 fw-semibold">Sent by:  Jane Doe</p>
+                        <p class = "fs-5">Location:  Los Angeles, USA</p>
+                        <p class="fs-5">Rating: <i class="text-warning fa fa-star"></i> 
+                            <i class="text-warning fa fa-star"></i> 
+                            <i class="text-warning fa fa-star"></i> 
+                            <i class="text-warning fa fa-star"></i> 
+                            <i class="text-warning fa-regular fa-star"></i> </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 col-sm-12">
+                    <div class="gallery-card">
+                        <div class="gallery-card-photo overflow-hidden">
+                        <img src="thumb-3.jpg" class="w-100" alt="">
+                        </div>
+                        <div class="gallery-info">
+                            <p class = "fs-4 fw-semibold">Sent by: Susan Smith</p>
+                        <p class = "fs-5">Location:  London, UK</p>
+                        <p class="fs-5">Rating: <i class="text-warning fa fa-star"></i> 
+                            <i class="text-warning fa fa-star"></i> 
+                            <i class="text-warning fa fa-star"></i> 
+                            <i class="text-warning fa-regular fa-star-half-stroke"></i>
+                            <i class="text-warning fa-regular fa-star"></i> </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 col-sm-12">
+                    <div class="gallery-card">
+                        <div class="gallery-card-photo overflow-hidden">
+                        <img src="thumb-4.jpg" class="w-100" alt="">
+                        </div>
+                        <div class="gallery-info">
+                            <p class = "fs-4 fw-semibold">Sent by: Michael Jones</p>
+                        <p class = "fs-5">Location:  Paris, France</p>
+                        <p class="fs-5">Rating: <i class="text-warning fa fa-star"></i> 
+                            <i class="text-warning fa fa-star"></i> 
+                            <i class="text-warning fa fa-star"></i> 
+                            <i class="text-warning fa fa-star"></i> 
+                            <i class="text-warning fa fa-star"></i> 
+                             </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 col-sm-12">
+                    <div class="gallery-card">
+                        <div class="gallery-card-photo overflow-hidden">
+                        <img src="thumb-5.jpg" class="w-100" alt="">
+                        </div>
+                        <div class="gallery-info">
+                            <p class = "fs-4 fw-semibold">Sent by: David Brown</p>
+                        <p class = "fs-5">Location: Sydney, Australia</p>
+                        <p class="fs-5">Rating: <i class="text-warning fa fa-star"></i> 
+                            <i class="text-warning fa fa-star"></i> 
+                            <i class="text-warning fa fa-star"></i> 
+                            <i class="text-warning fa fa-star"></i>
+                            <i class="text-warning fa-regular fa-star"></i> </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 col-sm-12">
+                    <div class="gallery-card">
+                        <div class="gallery-card-photo overflow-hidden">
+                        <img src="thumb-6.jpg" class="w-100" alt="">
+                        </div>
+                        <div class="gallery-info">
+                            <p class = "fs-4 fw-semibold">Sent by: Emily White</p>
+                        <p class = "fs-5">Location: Tokyo, Japan</p>
+                        <p class="fs-5">Rating: <i class="text-warning fa fa-star"></i> 
+                            <i class="text-warning fa fa-star"></i> 
+                            <i class="text-warning fa fa-star"></i> 
+                            <i class="text-warning fa-regular fa-star"></i>
+                            <i class="text-warning fa-regular fa-star"></i> </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 col-sm-12">
+                    <div class="gallery-card">
+                        <div class="gallery-card-photo overflow-hidden">
+                        <img src="thumb-7.jpg" class="w-100" alt="">
+                        </div>
+                        <div class="gallery-info">
+                            <p class = "fs-4 fw-semibold">Sent by: Peter Green</p>
+                        <p class = "fs-5">Location: Berlin, Germany</p>
+                        <p class="fs-5">Rating: <i class="text-warning fa fa-star"></i> 
+                            <i class="text-warning fa fa-star"></i> 
+                            <i class="text-warning fa fa-star"></i> 
+                            <i class="text-warning fa fa-star"></i> 
+                            <i class="text-warning fa-regular fa-star-half-stroke"></i> </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 col-sm-12">
+                    <div class="gallery-card">
+                        <div class="gallery-card-photo overflow-hidden">
+                        <img src="thumb-8.jpg" class="w-100" alt="">
+                        </div>
+                        <div class="gallery-info">
+                            <p class = "fs-4 fw-semibold">Sent by: Sarah Black</p>
+                        <p class = "fs-5">Location: Rome, Italy</p>
+                        <p class="fs-5">Rating: <i class="text-warning fa fa-star"></i> 
+                            <i class="text-warning fa fa-star"></i> 
+                            <i class="text-warning fa fa-star"></i> 
+                            <i class="text-warning fa fa-star"></i> 
+                            <i class="text-warning fa-regular fa-star-half-stroke"></i> </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 col-sm-12">
+                    <div class="gallery-card">
+                        <div class="gallery-card-photo overflow-hidden">
+                        <img src="thumb-9.jpg" class="w-100" alt="">
+                        </div>
+                        <div class="gallery-info">
+                            <p class = "fs-4 fw-semibold">Sent by: William Blue</p>
+                        <p class = "fs-5">Location: Barcelona, Spain</p>
+                        <p class="fs-5">Rating: <i class="text-warning fa fa-star"></i> 
+                            <i class="text-warning fa fa-star"></i> 
+                            <i class="text-warning fa fa-star"></i> 
+                            <i class="text-warning fa fa-star"></i> 
+                            <i class="text-warning fa-regular fa-star"></i> </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+      </section>
+      
+
+
+
+
+      
+      <div class="DailyForecastMaps mb-5">
+        <h2 class="text-center pt-5">Contact Us</h2>
+    </div>
+
+      <section id="Contact" style="background-image: url(contact-form-background.jpg)";>
+        <div class="container">
+            <div class="row justify-content-center">
+            <div class="col-lg-12 ">
+                <form>
+                <div class="inputs-Contact text-center d-flex flex-column justify-content-center align-items-center h-100 w-100 mb-5 pb-5 pt-5">
+                    <div class="group w-50 mb-3">
+                        <input type="text" class="form-control " placeholder="Your Name">
+                    </div>
+                    <div class="group w-50 mb-3">
+                        <input type="email" class="form-control w-100" placeholder="Your Email">
+                    </div>
+                    <div class="group w-50 mb-4">
+                        <textarea class="form-control w-100" placeholder="Your Message" rows="5"></textarea>
+                    </div>
+                      <button class="btn btn-primary p-2">Submit Your Inquiry</button>
+                    
+                </div>
+            </form>
+
+            </div>
+        </div>
+        </div>
+      </section>
+
+
+
+
+
+
+
+      <section id="Subscribe" style="background-color:rgb(98, 208, 252) ;">
+        <div class="info-Subscribe text-center">
+            <h2 class=" pt-5 text-white">Subscribe to Our Newsletter</h2>
+            <p class="text-white">Get the latest weather updates directly to your inbox.</p>
+            <div class="button-subscribe d-flex justify-content-center align-items-center pb-5">
+                <input type="email" class="form-control w-25 rounded-0 mx-2" placeholder="Enter your email" >
+                <button class="btn btn-primary  ">Subscribe</button>
+            </div>
+        </div>
+      </section>
+
+
+
+
+
+
+      <footer style="background-color: rgb(33, 37, 41); ;">
+           <div class="container">
+            <div class="socials ">
+                <ul class="list-unstyled d-flex align-items-center justify-content-center  w-100">
+                  <li><a target="_blank" href="https://www.facebook.com/"><span class="ico-circle"><i class="fa-brands fa-facebook"></i></span></a></li>
+                  <li><a target="_blank" href="https://www.instagram.com/"><span class="ico-circle"><i class="fa-brands fa-instagram"></i></span></a></li>
+                  <li><a target="_blank" href="https://www.twitter.com/"><span class="ico-circle"><i class="fa-brands fa-twitter"></i></span></a></li>
+                  <li><a target="_blank" href="https://www.linkedin.com/"><span class="ico-circle"><i class="fa-brands fa-linkedin"></i></span></a></li>
+                </ul>
+              <p class="text-white text-center">© Your Weather Service 2023. All Rights Reserved.</p>
+              </div>
+           </div>
+
+      </footer>
+
+
+    </div>
+
+    <script src="./bootstrap.bundle.min.js"></script>
+    <script src="./index.js"></script>
+</body>
+</html>            
